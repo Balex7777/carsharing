@@ -1,0 +1,10 @@
+frontend\carsharing-frontend\node_modules
+# Игнорировать папку build
+frontend\carsharing-frontend\build
+
+# Игнорировать все файлы .env
+*.env
+
+# Игнорировать временные файлы
+*.tmp
+*.log
